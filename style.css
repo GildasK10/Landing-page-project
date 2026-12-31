@@ -71,7 +71,86 @@ img {
 }
 
 .info {
+    padding: 50px;
     display: flex;
     flex-flow: column;
+    align-items: center;
+}
+
+.info-card {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    margin-top: 40px;
+    margin-bottom: 60px;
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.card p {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-img {
+    border: solid #3882F6;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+    padding: 100px;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
+.author {
+    font-size: 25px;
+    font-style: normal;
+}
+
+.footer {
+    background-color: #F9FAF8;
+    padding: 100px;
+}
+
+.call-action {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.call-action button {
+    border: solid #F9FAF8;
+    padding: 5px 30px 5px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: #F9FAF8;
+    background-color: #3882F6;
+}
+
+.copyright {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
