@@ -1,4 +1,5 @@
 # Landing-page-project
+This is my landing page project from the Odin project. 
 
 ## Image Credits
 
